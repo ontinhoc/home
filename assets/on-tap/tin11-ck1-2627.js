@@ -2742,7 +2742,7 @@ window.ON_TAP = {
          "ans": false
         }
        ],
-       "exp": "Trang 70 SGK: Aid khai báo kiểu INT (số nguyên) nên hệ QTCSDL sẽ từ chối giá trị chuỗi 'VanCao'."
+       "exp": "Trang 70 SGK: Aid khai báo kiểu INT (số nguyên) nên giá trị chuỗi 'VanCao' không hợp lệ, hệ QTCSDL không thể “tự động chuyển” Aid sang kiểu chữ. Lưu ý khi thực hành: MySQL ở chế độ chặt (strict – mặc định từ bản 5.7) báo lỗi và từ chối lưu; ở chế độ không chặt, MySQL chỉ cảnh báo và lưu giá trị thành 0."
       },
       {
        "n": "77",
@@ -2825,7 +2825,7 @@ window.ON_TAP = {
         },
         {
          "k": "d",
-         "h": "Để danh sách kết quả chỉ hiển thị các bản nhạc của nhạc sĩ có Aid = 2 và sắp xếp tên bản nhạc theo thứ tự bảng chữ cái, có thể bổ sung thêm WHERE bannhac.Aid = 2 ORDER BY bannhac.TenBN; vào trước dấu ;.",
+         "h": "Để danh sách kết quả chỉ hiển thị các bản nhạc của nhạc sĩ có Aid = 2 và sắp xếp tên bản nhạc theo thứ tự bảng chữ cái, có thể bổ sung thêm WHERE bannhac.Aid = 2 ORDER BY bannhac.TenBN vào trước dấu ;.",
          "level": "Vận dụng",
          "ans": true
         }
