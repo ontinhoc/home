@@ -138,3 +138,31 @@ html[data-theme="dark"] { --ok: #34d399; --bad: #f87171; }
   .ot-bar, .ot-draft, .ot-show { display: none !important; }
   .ot-q { break-inside: avoid; box-shadow: none; }
 }
+
+/* Đăng kí tính chuyên cần */
+.cc-box { margin: 0 0 12px; }
+.cc-card { background: var(--card); border: 1.5px solid color-mix(in srgb, var(--accent) 35%, var(--line)); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow); }
+.cc-title { font-weight: 800; font-size: 17px; margin-bottom: 6px; }
+.cc-card p { margin: 6px 0 10px; color: var(--muted); }
+.cc-acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.cc-warn { padding: 10px 12px; border-radius: 10px; margin: 8px 0; font-size: 15px; background: color-mix(in srgb, #f59e0b 14%, var(--card)); border: 1px solid color-mix(in srgb, #f59e0b 45%, transparent); }
+.cc-form { display: grid; grid-template-columns: 160px 1fr; gap: 12px; margin-top: 10px; }
+.cc-form label { display: grid; gap: 4px; font-weight: 700; font-size: 14px; }
+.cc-form select, .cc-form input { font: inherit; font-size: 16px; font-weight: 500; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--bg); color: var(--text); }
+.cc-form select:focus, .cc-form input:focus { outline: none; border-color: var(--accent); }
+.cc-err { color: var(--bad) !important; font-weight: 600; min-height: 1em; margin: 6px 0 0 !important; }
+.cc-id { display: grid; grid-template-columns: 1fr auto; gap: 12px; margin: 10px 0; }
+.cc-id > div { background: var(--accent-soft); border-radius: 12px; padding: 10px 14px; }
+.cc-id span { display: block; font-size: 13px; color: var(--muted); }
+.cc-id b { font-size: 22px; letter-spacing: .01em; }
+.cc-strip { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; padding: 10px 14px; border-radius: 12px; background: var(--card); border: 1px solid var(--line); font-size: 14.5px; }
+.cc-guest { background: transparent; border-style: dashed; }
+.cc-muted { color: var(--muted); }
+.cc-ok { color: var(--ok); font-weight: 700; }
+.cc-bad { color: var(--bad); font-weight: 600; }
+.cc-link { font: inherit; font-size: 14px; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; margin-left: auto; }
+@media (max-width: 640px) {
+  .cc-form, .cc-id { grid-template-columns: 1fr; }
+  .cc-link { margin-left: 0; }
+  .cc-acts .btn { width: 100%; justify-content: center; }
+}

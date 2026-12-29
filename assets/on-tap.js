@@ -8,6 +8,9 @@
   var store = {};
   try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
   function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+  // báo cho chuyen-can.js (nếu có) mỗi lần trả lời / làm lại
+  function emit(name, detail) { try { document.dispatchEvent(new CustomEvent('ontap:' + name, { detail: detail })); } catch (e) {} }
+  window.ON_TAP_STORE = store;
 
   var state = { part: (location.hash.match(/^#(p\d)/) || [])[1] || D.parts[0].id, filter: 'all' };
   var LV = { 'Biết': 'Nhận biết', 'Hiểu': 'Thông hiểu', 'Vận dụng': 'Vận dụng' };
@@ -121,6 +124,7 @@
     if (!confirm('Xoá toàn bộ câu trả lời của ' + p.title + ' để làm lại từ đầu?')) return;
     Object.keys(store).forEach(function (k) { if (k.indexOf(p.id + '-') === 0) delete store[k]; });
     save(); render();
+    if (p.type !== 'essay') emit('reset', { p: p.id });
   });
   tools.appendChild(filters); tools.appendChild(jump); tools.appendChild(reset);
   var prog = el('div', 'ot-progress');
@@ -128,7 +132,7 @@
 
   // thanh tiến độ phải là con trực tiếp của app để "dính" suốt trang
   var list = el('div', 'ot-listing');
-  app.appendChild(head); app.appendChild(bar); app.appendChild(tools); app.appendChild(list);
+  app.appendChild(head); app.appendChild(el('div', 'cc-mount')); app.appendChild(bar); app.appendChild(tools); app.appendChild(list);
 
   D.parts.forEach(function (p) {
     var b = el('button', 'tab'); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.p = p.id;
@@ -204,6 +208,7 @@
       b.addEventListener('click', function () {
         if (store[id]) return;
         store[id] = o.k; save(); paint(); afterAnswer(p, q, c);
+        emit('answer', { u: id, a: o.k });
       });
       wrap.appendChild(b);
     });
@@ -233,6 +238,7 @@
         b.addEventListener('click', function () {
           if (store[id + it.k] != null) return;
           store[id + it.k] = v[0]; save(); paint(); afterAnswer(p, q, c);
+          emit('answer', { u: id + it.k, a: v[0] ? 'T' : 'F' });
         });
         btns.appendChild(b);
       });
