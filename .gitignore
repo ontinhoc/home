@@ -27,3 +27,6 @@ temp*
 *.bak
 *.diff
 *.log
+
+# Cấu hình công cụ cục bộ
+.claude/

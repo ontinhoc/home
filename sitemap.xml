@@ -1,28 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Trang chủ -->
-  <url>
-    <loc>https://tinhocthaysu.top/</loc>
-    <priority>1.0</priority>
-  </url>
-
-  <!-- Tin học phổ thông lớp 3–5 -->
-  <url>
-    <loc>https://tinhocthaysu.top/tin-hoc-pho-thong-lop-3-5.html</loc>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Tin học phổ thông lớp 6–9 -->
-  <url>
-    <loc>https://tinhocthaysu.top/tin-hoc-pho-thong-lop-6-9.html</loc>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Tin học phổ thông lớp 10–12 -->
-  <url>
-    <loc>https://tinhocthaysu.top/tin-hoc-pho-thong-lop-10-12.html</loc>
-    <priority>0.9</priority>
-  </url>
-
+  <url><loc>https://tinhocthaysu.top/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
+  <url><loc>https://tinhocthaysu.top/hoc-tin-thpt.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://tinhocthaysu.top/luyen-tap.html</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
+  <url><loc>https://tinhocthaysu.top/goc-tin-hoc.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tinhocthaysu.top/ho-tro-cong-nghe.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-1-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-2-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-3-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-4-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-5-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-6-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-7-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-8-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-9-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-10-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-11-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-12-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-13-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-14-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-15-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-16-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-17-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-18-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-19-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-20-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-21-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-22-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-23-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-24-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-25-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-26-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-27-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-28-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-29-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-30-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-31-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-1.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-2.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-3.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-4.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-bai-5.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-on-tap-ck1.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-11-on-tap-gk1.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-1-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-2-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-3-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-4-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-5-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-6-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-7-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-8-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-9-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-10-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-11-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-12-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-13-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-14-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-15-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-16-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-17-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-18-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-19-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-20-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-21-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-22-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-23-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-24-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-25-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-26-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-27-ly-thuyet.html</loc><lastmod>2026-12-29</lastmod><priority>0.8</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-1.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-2.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-3.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-4.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-5.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-bai-6.html</loc><lastmod>2026-12-29</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-on-tap-ck1.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tinhocthaysu.top/tin-12-on-tap-gk1.html</loc><lastmod>2026-12-29</lastmod><priority>0.7</priority></url>
+  <url><loc>https://tinhocthaysu.top/huong-dan-tu-luan-gk1-tin-11.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/huong-dan-tu-luan-ck1-tin-11.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/thay_the_mysql_bang_xampp.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/lam-viec-voi-heidisql.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/huong-dan-ket-noi-LAN.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/hdtnhn11-cd5.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/hdtnhn11-cd6.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/hdtnhn11-cd7.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/hdtnhn11-cd8.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/hdtnhn11-cd9.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/huong-dan-tu-luan-gk2-tin-11.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
+  <url><loc>https://tinhocthaysu.top/huong-dan-tu-luan-ck2-tin-11.html</loc><lastmod>2026-12-29</lastmod><priority>0.5</priority></url>
 </urlset>

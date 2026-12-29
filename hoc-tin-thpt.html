@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Học Tin THPT | Tin học thầy Sự</title>
+  <meta name="description" content="Kiến thức trọng tâm từng bài Tin học lớp 10, 11, 12 theo SGK, kèm trắc nghiệm củng cố.">
+  <meta name="author" content="Trần Công Sự">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="canonical" href="https://tinhocthaysu.top/hoc-tin-thpt.html">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tinhocthaysu.top/hoc-tin-thpt.html">
+  <meta property="og:title" content="Học Tin THPT | Tin học thầy Sự">
+  <meta property="og:description" content="Kiến thức trọng tâm từng bài Tin học lớp 10, 11, 12 theo SGK, kèm trắc nghiệm củng cố.">
+  <meta property="og:image" content="https://tinhocthaysu.top/assets/og-image.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-page="hoc">
+  <a class="skip-link" href="#noi-dung">Bỏ qua, tới nội dung</a>
+  <div data-site-header></div>
+  <main id="noi-dung">
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs"><a href="index.html">Trang chủ</a> › Học Tin THPT</div>
+        <h1>Học Tin học THPT</h1>
+        <p>Mỗi bài gồm phần kiến thức trọng tâm cô đọng và (nếu có) trắc nghiệm củng cố. Bài đã mở sẽ được đánh dấu xanh trên máy của em.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="tabs" role="tablist" data-grade-tabs data-default="11">
+          <button class="tab" type="button" role="tab" data-g="10">Lớp 10</button>
+          <button class="tab" type="button" role="tab" data-g="11">Lớp 11</button>
+          <button class="tab" type="button" role="tab" data-g="12">Lớp 12</button>
+        </div>
+        <div class="search" data-search role="search" style="max-width:520px;margin-bottom:26px">
+          <span class="s-icon" aria-hidden="true">⌕</span>
+          <label class="sr-only" for="q">Tìm bài học</label>
+          <input id="q" type="search" placeholder="Tìm nhanh bài học…" autocomplete="off">
+          <ul class="search-results" hidden></ul>
+        </div>
+        <div data-grade-panel="10"><div data-render="lessons" data-grade="10"></div></div>
+        <div data-grade-panel="11" hidden>
+          <div data-render="lessons" data-grade="11"></div>
+          <div class="term"><h3>Hoạt động trải nghiệm, hướng nghiệp 11</h3><div data-render="experience"></div></div>
+        </div>
+        <div data-grade-panel="12" hidden><div data-render="lessons" data-grade="12"></div></div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
