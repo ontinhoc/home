@@ -10,3 +10,20 @@ coverage/
 Thumbs.db
 .DS_Store
 .vscode/
+# --- Không bao giờ đưa lên web công khai (Giai đoạn 0, 29/12/2026) ---
+# Dữ liệu học sinh: bảng điểm, kết quả
+*.xlsx
+*.xls
+*.csv
+Kq-*
+kq-*
+# Mã server, công cụ nội bộ: để ở repo private home-tools
+server/
+cloudflare/
+.wrangler/
+# File tạm, sao lưu
+tmp*
+temp*
+*.bak
+*.diff
+*.log
