@@ -1,0 +1,140 @@
+/* Trang ôn tập (dùng cùng site.css) */
+:root { --ok: #059669; --bad: #dc2626; --mono: ui-monospace, "Cascadia Code", Consolas, "Courier New", monospace; }
+html[data-theme="dark"] { --ok: #34d399; --bad: #f87171; }
+
+.ot-intro { display: grid; gap: 10px; margin-bottom: 18px; }
+.ot-details { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 0 18px; }
+.ot-details summary { cursor: pointer; font-weight: 700; padding: 14px 0; }
+.ot-details[open] summary { border-bottom: 1px solid var(--line); margin-bottom: 10px; }
+.ot-summary p { margin: 0 0 10px; font-size: 15px; }
+.ot-list { margin: 6px 0 12px; padding-left: 22px; }
+.ot-list li { margin: 4px 0; }
+
+.ot-bar {
+  position: sticky; top: 66px; z-index: 20; background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  padding: 12px 0 10px; border-bottom: 1px solid var(--line); margin-bottom: 8px; scroll-margin-top: 0;
+}
+.ot-tabs { margin-bottom: 10px; }
+.ot-tabs .tab small { font-weight: 600; opacity: .7; margin-left: 4px; }
+.ot-progress { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14.5px; color: var(--muted); }
+.ot-meter { flex: 1 1 160px; max-width: 280px; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.ot-meter span { display: block; height: 100%; background: linear-gradient(90deg, var(--blue), var(--violet)); transition: width .3s; }
+.ot-progress b { color: var(--text); }
+.ot-progress b.ok { color: var(--ok); }
+.ot-progress b.bad { color: var(--bad); }
+.ot-tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 4px 0 6px; scroll-margin-top: 170px; }
+.ot-filters { display: flex; gap: 6px; flex-wrap: wrap; }
+.ot-chip {
+  font: inherit; font-size: 13.5px; font-weight: 600; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--card); color: var(--text);
+}
+.ot-chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.ot-chip[hidden] { display: none; }
+.ot-reset { margin-left: auto; color: var(--muted); }
+.ot-jump {
+  font: inherit; font-size: 13.5px; padding: 6px 10px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--text); max-width: 100%;
+}
+.ot-jump[hidden] { display: none; }
+
+.ot-ptitle { font-size: clamp(20px, 2.6vw, 26px); margin: 22px 0 4px; letter-spacing: -.01em; }
+.ot-note { color: var(--muted); margin: 0 0 8px; }
+.ot-gtitle {
+  font-size: 16.5px; margin: 30px 0 12px; padding: 8px 14px; border-left: 4px solid var(--accent);
+  background: var(--accent-soft); border-radius: 0 10px 10px 0; scroll-margin-top: 170px;
+}
+
+.ot-q {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px;
+  box-shadow: var(--shadow); margin-bottom: 14px; scroll-margin-top: 170px; border-left: 4px solid var(--line);
+}
+.ot-q[data-st="ok"] { border-left-color: var(--ok); }
+.ot-q[data-st="bad"] { border-left-color: var(--bad); }
+.ot-qhead { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+.ot-qno { font-weight: 800; font-size: 16px; margin-right: 4px; }
+.ot-tag { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+.ot-yccd { margin: 0 0 6px; font-size: 13px; color: var(--muted); }
+.ot-stem p { margin: 0 0 8px; font-size: 16px; overflow-wrap: anywhere; }
+.ot-sub { font-weight: 700; margin-top: 10px !important; }
+.ot-q code, .ot-summary code, .ot-fb code { font-family: var(--mono); font-size: .92em; background: color-mix(in srgb, var(--muted) 12%, transparent); padding: 1px 5px; border-radius: 5px; }
+.ot-code {
+  font-family: var(--mono); font-size: 14px; line-height: 1.55; background: #0f172a; color: #e2e8f0;
+  padding: 12px 14px; border-radius: 10px; overflow-x: auto; margin: 6px 0 10px; white-space: pre; tab-size: 4;
+}
+
+.ot-opts { display: grid; gap: 8px; margin-top: 10px; }
+.ot-opts.short { grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); }
+.ot-opt {
+  display: flex; gap: 10px; align-items: flex-start; text-align: left; width: 100%; font: inherit; font-size: 15.5px;
+  padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); color: var(--text);
+  cursor: pointer; transition: border-color .15s, background .15s; min-width: 0;
+}
+.ot-opt:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+.ot-opt:disabled { cursor: default; }
+.ot-opt .ot-otext { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.ot-opt .ot-code { margin: 6px 0 0; font-size: 13px; }
+.ot-key {
+  flex: none; width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; font-weight: 800; font-size: 14px;
+  background: var(--card); border: 1px solid var(--line);
+}
+.ot-opt.right { border-color: var(--ok); background: color-mix(in srgb, var(--ok) 12%, var(--card)); }
+.ot-opt.right .ot-key { background: var(--ok); color: #fff; border-color: var(--ok); }
+.ot-opt.wrong { border-color: var(--bad); background: color-mix(in srgb, var(--bad) 10%, var(--card)); }
+.ot-opt.wrong .ot-key { background: var(--bad); color: #fff; border-color: var(--bad); }
+.ot-opt:disabled:not(.right):not(.wrong) { opacity: .6; }
+
+.ot-fb { margin-top: 10px; padding: 12px 14px; border-radius: 12px; font-size: 15px; border: 1px solid; }
+.ot-fb > div { margin-top: 4px; }
+.ot-fb.mini { padding: 4px 10px; font-size: 13.5px; display: inline-block; border-radius: 8px; }
+.ot-fb.ok { border-color: color-mix(in srgb, var(--ok) 40%, transparent); background: color-mix(in srgb, var(--ok) 8%, var(--card)); }
+.ot-fb.ok > b { color: var(--ok); }
+.ot-fb.bad { border-color: color-mix(in srgb, var(--bad) 40%, transparent); background: color-mix(in srgb, var(--bad) 7%, var(--card)); }
+.ot-fb.bad > b { color: var(--bad); }
+.ot-fb.info { border-color: color-mix(in srgb, var(--accent) 35%, transparent); background: var(--accent-soft); }
+
+.ot-tf { display: grid; gap: 8px; margin-top: 10px; }
+.ot-tfrow {
+  display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: center;
+  padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg);
+}
+.ot-tfrow[data-st="ok"] { border-color: color-mix(in srgb, var(--ok) 55%, var(--line)); }
+.ot-tfrow[data-st="bad"] { border-color: color-mix(in srgb, var(--bad) 55%, var(--line)); }
+.ot-tftext { display: flex; gap: 10px; align-items: flex-start; font-size: 15.5px; }
+.ot-tftext .ot-key { width: 26px; height: 26px; font-size: 13px; }
+.ot-tfbtns { display: flex; gap: 6px; }
+.ot-tfbtn {
+  font: inherit; font-weight: 700; font-size: 14px; padding: 7px 14px; border-radius: 10px; cursor: pointer;
+  border: 1.5px solid var(--line); background: var(--card); color: var(--text); min-width: 64px;
+}
+.ot-tfbtn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.ot-tfbtn:disabled { cursor: default; opacity: .55; }
+.ot-tfbtn.right { opacity: 1; border-color: var(--ok); background: var(--ok); color: #fff; }
+.ot-tfbtn.wrong { opacity: 1; border-color: var(--bad); background: var(--bad); color: #fff; }
+.ot-tffb { grid-column: 1 / -1; }
+.ot-tffb:empty { display: none; }
+.ot-tffb .ot-fb { margin-top: 0; }
+
+.ot-draft {
+  width: 100%; font: inherit; font-size: 15px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--line);
+  background: var(--bg); color: var(--text); margin: 6px 0 10px; resize: vertical;
+}
+.ot-guide { margin-top: 12px; padding: 14px 16px; border-radius: 12px; background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); }
+.ot-guide p { margin: 0 0 6px; }
+.ot-guide .ot-list { margin: 0 0 8px; }
+
+@media (max-width: 640px) {
+  .ot-q { padding: 14px 14px; }
+  .ot-tfrow { grid-template-columns: 1fr; }
+  .ot-tfbtns .ot-tfbtn { flex: 1; }
+  .ot-reset { margin-left: 0; }
+  .ot-bar { padding: 8px 0 8px; }
+  .ot-tabs { margin-bottom: 6px; gap: 6px; }
+  .ot-tabs .tab { padding: 7px 12px; font-size: 14px; }
+  .ot-progress { font-size: 13px; gap: 8px; }
+  .ot-tools { gap: 6px; }
+}
+@media print {
+  .ot-bar, .ot-draft, .ot-show { display: none !important; }
+  .ot-q { break-inside: avoid; box-shadow: none; }
+}

@@ -100,11 +100,17 @@ window.SITE_DATA = {
 
   /* Ôn tập kiểm tra. current: true = đang mở, hiện trên trang chủ */
   reviews: [
-    { grade: '11', name: 'Ôn tập cuối học kỳ 1', current: true, links: [
+    { grade: '11', name: 'Ôn tập cuối học kỳ 1 (2026–2027)', current: true, links: [
+      ['Trắc nghiệm, Đúng/Sai & tự luận – có giải thích', 'tin-11-on-tap-ck1-2627.html']
+    ]},
+    { grade: '12', name: 'Ôn tập cuối học kỳ 1 (2026–2027)', current: true, links: [
+      ['Trắc nghiệm & Đúng/Sai – có giải thích', 'tin-12-on-tap-ck1-2627.html']
+    ]},
+    { grade: '11', name: 'Ôn tập cuối học kỳ 1 (bộ câu hỏi cũ)', links: [
       ['Ôn tập trắc nghiệm', 'tin-11-on-tap-ck1.html'],
       ['Gợi ý trả lời tự luận', 'huong-dan-tu-luan-ck1-tin-11.html']
     ]},
-    { grade: '12', name: 'Ôn tập cuối học kỳ 1', current: true, links: [
+    { grade: '12', name: 'Ôn tập cuối học kỳ 1 (bộ câu hỏi cũ)', links: [
       ['Ôn tập trắc nghiệm', 'tin-12-on-tap-ck1.html']
     ]},
     { grade: '11', name: 'Ôn tập giữa học kỳ 1', links: [
